@@ -1,11 +1,18 @@
 {
   "source": "Pinned repositories of github.com/RolanthHuang, written by .github/workflows/pinned-doors.yml. While fewer than four are pinned, the hall fills its doors from SITE.hall.defaults in assets/projects.js.",
-  "updated": "2026-11-27T08:43:10.898Z",
+  "updated": "2026-11-29T20:38:03.332Z",
   "pinned": [
     {
       "repo": "hurst-spike-risk-demo",
       "description": "",
       "url": "https://github.com/RolanthHuang/hurst-spike-risk-demo",
+      "homepage": "",
+      "preview": ""
+    },
+    {
+      "repo": "Youbike_Station_Forecasts",
+      "description": "",
+      "url": "https://github.com/RolanthHuang/Youbike_Station_Forecasts",
       "homepage": "",
       "preview": ""
     },
@@ -31,16 +38,9 @@
       "preview": ""
     },
     {
-      "repo": "WOODWEAVE",
+      "repo": "ShipInBottle",
       "description": "",
-      "url": "https://github.com/RolanthHuang/WOODWEAVE",
-      "homepage": "",
-      "preview": ""
-    },
-    {
-      "repo": "Youbike_Station_Forecasts",
-      "description": "",
-      "url": "https://github.com/RolanthHuang/Youbike_Station_Forecasts",
+      "url": "https://github.com/RolanthHuang/ShipInBottle",
       "homepage": "",
       "preview": ""
     }
