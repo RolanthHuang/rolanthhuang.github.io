@@ -1,6 +1,6 @@
 {
   "source": "Pinned repositories of github.com/RolanthHuang, written by .github/workflows/pinned-doors.yml. While fewer than four are pinned, the hall fills its doors from SITE.hall.defaults in assets/projects.js.",
-  "updated": "2026-11-29T20:38:03.332Z",
+  "updated": "2026-12-02T02:49:24.720Z",
   "pinned": [
     {
       "repo": "hurst-spike-risk-demo",
@@ -24,6 +24,13 @@
       "preview": ""
     },
     {
+      "repo": "molecularstructureEX",
+      "description": "",
+      "url": "https://github.com/RolanthHuang/molecularstructureEX",
+      "homepage": "",
+      "preview": ""
+    },
+    {
       "repo": "Binance_Trading_Volume_3D_Terrain_Diagram",
       "description": "",
       "url": "https://github.com/RolanthHuang/Binance_Trading_Volume_3D_Terrain_Diagram",
@@ -34,13 +41,6 @@
       "repo": "material-planning-scenario-simulator",
       "description": "Synthetic material planning and supply-chain scenario simulator with static and dynamic browser demos.",
       "url": "https://github.com/RolanthHuang/material-planning-scenario-simulator",
-      "homepage": "",
-      "preview": ""
-    },
-    {
-      "repo": "ShipInBottle",
-      "description": "",
-      "url": "https://github.com/RolanthHuang/ShipInBottle",
       "homepage": "",
       "preview": ""
     }
